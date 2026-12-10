@@ -10,6 +10,6 @@
     "i18n:check": "node scripts/check-i18n.mjs"
   },
   "dependencies": {
-    "ws": "8.22.0"
+    "ws": "8.23.0"
   }
 }
